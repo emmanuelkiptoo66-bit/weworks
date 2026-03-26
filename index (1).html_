@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Weworkbook - Certificate Verification</title>
+    <style>
+        body { background-color: #f8f9fa; }
+        header { background: #fff; border-bottom: 1px solid #ddd; padding: 20px 0; }
+        .logo a { color: #333; font-weight: bold; text-decoration: none; font-size: 2rem; }
+        #certDetails { padding: 60px 0; }
+        .term-conditionContent { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        footer { background: #343a40; color: white; padding: 40px 0; margin-top: 50px; }
+        .btn-rnd { background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 50%; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container-fluid text-center">
+            <h1 class="logo"><a href="#">Weworkbook</a></h1>
+        </div>
+    </header>
+
+    <section id="certDetails">
+        <div class="container">			
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="term-title mb-4">
+                        <h2>Certificate Details</h2>
+                    </div>
+                    <div class="term-conditionContent">
+                        <p><strong>Issuing Organisation:</strong> Australian National Training Pty Ltd</p>
+                        <p><strong>Certificate Number:</strong> ANT93339</p>
+                        <p><strong>Student Name:</strong> Joyvine Jerono Kimeto</p>
+                        <p><strong>Course:</strong> CHC43115 - Certificate IV in Disability</p>
+                        <hr>
+                        <p>Status: <span class="badge badge-success">Verified</span></p>
+                    </div>  
+                </div>					
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Weworkbook - Student Management System</p>
+        </div>
+    </footer>
+</body>
+</html>
